@@ -159,3 +159,4 @@ I've been thinking for quite some time about trying to compile a list of all the
 1. **Upchuck** - Monday, October 13, 2025 @ Moe's Original BBQ, Englewood, CO
 1. **Johnny Blue Skies (Sturgill Simpson)** - Wednesday, September 23, 2026 @ Ball Arena, Denver, CO
 1. **Osees** - Thursday, October 11, 2026 @ Ogden Theatre, Denver CO
+1. **Vince Staples** - Wednesday, November 11, 2026 @ The Fillmore, Denver, CO
