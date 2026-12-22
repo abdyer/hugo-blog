@@ -1,11 +1,11 @@
 ---
 title: "Top Albums of 2025"
 date: 2025-12-20T11:12:51-07:00
-draft: true
+draft: false
 categories: ["Music", "Top Albums"]
 ---
 
-This was the year I discovered Upchuck, so I put all three of their albums on the list despite only one of them being released this year. Strangely, my beloved Osees only release one album this year and for some reason, it was a quiet hip-hop release year for me.
+This was the year I discovered Upchuck, so I put all three of their albums on the list despite only one of them being released this year. Strangely, my beloved Osees only released one album this year and for some reason, it was a quiet hip-hop release year for me.
 
 1. **Osees - Abomination Revealed At Last** Of course they're on the list. Every time. I caught them again at the Ogden this year and they were as solid as ever.
 2. **Upchuck - Sense Yourself** You know you're in for a hardcore treat when you see KT's bloody face on the cover. Rising from Atlanta's skate/DIY scene, the entire crowd is a giant mosh pit at their shows. I saw this first hand when I caught them at Moe's BBQ when they came through Denver this year.

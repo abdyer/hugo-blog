@@ -1,7 +1,7 @@
 ---
 title: "Top Albums of 2026"
 date: 2026-12-19T10:25:46-07:00
-draft: true
+draft: false
 categories: ["Music", "Top Albums"]
 ---
 
